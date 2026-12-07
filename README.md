@@ -109,8 +109,15 @@
 ## GitHub activity
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mohmmed-Alkadi&show_icons=true&hide_border=true&bg_color=0B1120&title_color=F8FAFC&text_color=CBD5E1&icon_color=22D3EE&ring_color=8B5CF6" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohmmed-Alkadi&layout=compact&hide_border=true&bg_color=0B1120&title_color=F8FAFC&text_color=CBD5E1&icon_color=22D3EE" alt="Most used languages" />
+  <a href="https://github.com/mohmmed-Alkadi?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-3-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1120" alt="Repositories" />
+  </a>
+  <a href="https://github.com/mohmmed-Alkadi?tab=followers">
+    <img src="https://img.shields.io/github/followers/mohmmed-Alkadi?label=Followers&style=for-the-badge&color=22D3EE&labelColor=0B1120" alt="Followers" />
+  </a>
+  <a href="https://github.com/mohmmed-Alkadi">
+    <img src="https://img.shields.io/github/last-commit/mohmmed-Alkadi/mohmmed-Alkadi?label=Latest%20activity&style=for-the-badge&color=F59E0B&labelColor=0B1120" alt="Latest activity" />
+  </a>
 </div>
 
 <br />
