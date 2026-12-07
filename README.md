@@ -123,7 +123,9 @@
 <br />
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mohmmed-Alkadi&hide_border=true&background=0B1120&ring=8B5CF6&fire=F59E0B&currStreakLabel=F8FAFC&sideLabels=CBD5E1&dates=64748B" alt="GitHub contribution streak" width="70%" />
+  <a href="https://github.com/mohmmed-Alkadi?tab=overview">
+    <img src="https://img.shields.io/badge/View_GitHub_contribution_graph-0B1120?style=for-the-badge&logo=github&logoColor=white&labelColor=8B5CF6" alt="View GitHub contribution graph" />
+  </a>
 </div>
 
 <br />
