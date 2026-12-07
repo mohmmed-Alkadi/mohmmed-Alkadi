@@ -1,0 +1,63 @@
+<svg width="1600" height="420" viewBox="0 0 1600 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Mohmmed Sharaf Al-qadi developer profile banner</title>
+  <desc id="desc">A dark futuristic developer profile banner with neon violet and cyan accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080B18"/>
+      <stop offset="0.55" stop-color="#111827"/>
+      <stop offset="1" stop-color="#0B1120"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="260" y1="0" x2="1390" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6"/>
+      <stop offset="0.52" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <radialGradient id="orbA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 80) rotate(35) scale(420 260)">
+      <stop stop-color="#7C3AED" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1360 340) rotate(-30) scale(390 260)">
+      <stop stop-color="#06B6D4" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="420" rx="28" fill="url(#bg)"/>
+  <rect width="1600" height="420" rx="28" fill="url(#grid)"/>
+  <ellipse cx="260" cy="80" rx="420" ry="260" fill="url(#orbA)"/>
+  <ellipse cx="1360" cy="340" rx="390" ry="260" fill="url(#orbB)"/>
+
+  <g opacity="0.78">
+    <circle cx="1280" cy="92" r="92" stroke="url(#glow)" stroke-opacity="0.33"/>
+    <circle cx="1280" cy="92" r="66" stroke="#22D3EE" stroke-opacity="0.22"/>
+    <circle cx="1280" cy="92" r="5" fill="#22D3EE"/>
+    <path d="M1192 92H1368M1280 4V180" stroke="#22D3EE" stroke-opacity="0.18"/>
+  </g>
+
+  <g opacity="0.85">
+    <path d="M1040 350C1160 260 1220 280 1300 200C1380 120 1460 150 1540 66" stroke="url(#glow)" stroke-width="2" stroke-linecap="round"/>
+    <path d="M1040 350C1160 260 1220 280 1300 200C1380 120 1460 150 1540 66" stroke="url(#glow)" stroke-width="14" stroke-linecap="round" opacity="0.15" filter="url(#blur)"/>
+    <circle cx="1300" cy="200" r="4" fill="#F59E0B"/>
+    <circle cx="1460" cy="150" r="4" fill="#A78BFA"/>
+  </g>
+
+  <g transform="translate(128 92)">
+    <rect width="74" height="74" rx="22" fill="#111827" stroke="url(#glow)" stroke-width="2"/>
+    <path d="M23 28L38 43L23 58M45 58H55" stroke="#F8FAFC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="128" y="235" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="800" letter-spacing="-2">Mohmmed Sharaf Al-qadi</text>
+  <text x="132" y="283" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="500" letter-spacing="4">BUILDING DIGITAL EXPERIENCES WITH INTENTION</text>
+  <rect x="132" y="316" width="210" height="4" rx="2" fill="url(#glow)"/>
+  <circle cx="364" cy="318" r="4" fill="#22D3EE"/>
+  <circle cx="382" cy="318" r="4" fill="#8B5CF6"/>
+  <circle cx="400" cy="318" r="4" fill="#F59E0B"/>
+
+  <text x="128" y="378" fill="#64748B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="2">DEVELOPER · DESIGNER · LIFELONG LEARNER</text>
+</svg>
