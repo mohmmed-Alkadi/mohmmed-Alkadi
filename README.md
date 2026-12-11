@@ -1,161 +1,108 @@
-<!--
-  GitHub Profile README — Mohmmed Sharaf Al-qadi
-  Quick start:
-  1) Create a public repository with the exact same name as your GitHub username.
-  2) Copy this README.md and the assets/ folder into it.
-  3) This profile is ready to publish and can be refined as your projects grow.
--->
-
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="Mohmmed Sharaf Al-qadi — Developer profile banner" width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Mohmmed Sharaf Al-qadi — Software Developer" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
-  <a href="https://github.com/mohmmed-Alkadi?tab=followers">
-    <img src="https://img.shields.io/github/followers/mohmmed-Alkadi?label=Followers&style=for-the-badge&color=7C3AED&labelColor=111827" alt="GitHub followers" />
-  </a>
-  <a href="https://github.com/mohmmed-Alkadi">
-    <img src="https://img.shields.io/github/stars/mohmmed-Alkadi?label=Stars&style=for-the-badge&color=06B6D4&labelColor=111827" alt="GitHub stars" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=mohmmed-Alkadi&style=for-the-badge&color=F59E0B&label=PROFILE+VIEWS" alt="Profile views" />
+  <a href="https://github.com/mohmmed-Alkadi">GitHub Profile</a> ·
+  <a href="https://github.com/mohmmed-Alkadi?tab=repositories">All Repositories</a> ·
+  <a href="mailto:Mohmmed2005ing@gmail.com">Email</a>
 </div>
 
-<br />
+## About Me
 
-## Hello, I'm Mohmmed Sharaf Al-qadi
+I'm a Software Developer and student passionate about building practical software solutions. I enjoy exploring new technologies, developing applications, and turning ideas into meaningful projects. I'm continuously learning, improving my skills, and growing through hands-on experience.
 
-> **Developer • Builder • Lifelong Learner**
->
-> I turn thoughtful ideas into polished, useful digital experiences. I care about clean architecture, elegant interfaces, and products that feel simple to use.
+> **Learning, Building, and Growing.**
 
-<div align="center">
-  <a href="https://github.com/mohmmed-Alkadi">GitHub</a> ·
-  <a href="https://github.com/mohmmed-Alkadi?tab=repositories">Repositories</a>
-</div>
+- **Role:** Software Developer
+- **Level:** Student & Developer — Building Practical Experience.
+- **Location:** Yemen
+- **Email:** [Mohmmed2005ing@gmail.com](mailto:Mohmmed2005ing@gmail.com)
+- **GitHub:** [github.com/mohmmed-Alkadi](https://github.com/mohmmed-Alkadi)
 
-<br />
+## Tech Stack & Technologies
 
-## About me
+I use these technologies across projects and continue to build practical experience with them.
 
-- Building **thoughtful digital experiences and practical software projects**
-- Exploring **modern web development, clean architecture, and product design**
-- Open to **collaborations, meaningful products, and ambitious ideas**
-- Based in **the open-source community**
-- Fun fact: **I enjoy turning ideas into polished, useful experiences**
+### Programming languages
 
-<br />
+<p>
+  <img src="https://img.shields.io/badge/C%2B%2B-111111?style=flat-square&logo=cplusplus&logoColor=00599C" alt="C++" />
+  <img src="https://img.shields.io/badge/Dart-111111?style=flat-square&logo=dart&logoColor=0175C2" alt="Dart" />
+  <img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/PHP-111111?style=flat-square&logo=php&logoColor=777BB4" alt="PHP" />
+</p>
 
-## What I do
+### Frameworks & libraries
+
+<p>
+  <img src="https://img.shields.io/badge/Flutter-111111?style=flat-square&logo=flutter&logoColor=02569B" alt="Flutter" />
+  <img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=node.js&logoColor=5FA04E" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-111111?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express.js" />
+</p>
+
+### Web, data & tools
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-111111?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/REST_APIs-111111?style=flat-square&logo=fastapi&logoColor=009688" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/SQLite-111111?style=flat-square&logo=sqlite&logoColor=003B57" alt="SQLite" />
+  <img src="https://img.shields.io/badge/MySQL-111111?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" />
+</p>
+
+## Featured Projects
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>01 · Build</h3>
-      <p>Reliable applications with maintainable code, thoughtful APIs, and a user-first mindset.</p>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/mohmmed-Alkadi/yemen-assist-system"><img src="https://raw.githubusercontent.com/mohmmed-Alkadi/yemen-assist-system/main/public/favicon.svg" alt="Yemen Assist System" width="96" height="96" /></a>
+      <h3><a href="https://github.com/mohmmed-Alkadi/yemen-assist-system">Yemen Assist System</a></h3>
+      <p>A bilingual portfolio and project-request platform for digital services in Yemen, with public project pages, customer accounts, requests, team content, and an administration area.</p>
+      <p><sub>React · TypeScript · Vite · Node.js · Express · SQLite</sub></p>
+      <a href="https://github.com/mohmmed-Alkadi/yemen-assist-system">View Repository →</a>
     </td>
-    <td width="50%" valign="top">
-      <h3>02 · Design</h3>
-      <p>Clear interfaces with strong hierarchy, accessible interactions, and a distinctive visual language.</p>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/mohmmed-Alkadi/Mirsad-The-Arab-Astronomical-Observatory"><img src="https://raw.githubusercontent.com/mohmmed-Alkadi/Mirsad-The-Arab-Astronomical-Observatory/main/src/assets/desert-night.jpg" alt="Mirsad — The Arab Astronomical Observatory" width="160" height="96" /></a>
+      <h3><a href="https://github.com/mohmmed-Alkadi/Mirsad-The-Arab-Astronomical-Observatory">Mirsad</a></h3>
+      <p>An interactive Arab astronomical observatory exploring educational sky maps, estimated Moon phases, planets, space exploration, and the scientific heritage of Arab and Muslim astronomers.</p>
+      <p><sub>React · TypeScript · TanStack Start · Tailwind CSS · Vite</sub></p>
+      <a href="https://github.com/mohmmed-Alkadi/Mirsad-The-Arab-Astronomical-Observatory">View Repository →</a>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03 · Improve</h3>
-      <p>Iterating through feedback, testing ideas, and continuously raising the quality bar.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>04 · Share</h3>
-      <p>Documenting what I learn and contributing useful ideas back to the community.</p>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/mohmmed-Alkadi/Fszaat_akhow-0"><img src="https://raw.githubusercontent.com/mohmmed-Alkadi/Fszaat_akhow-0/main/public/images/kitchen.jpg" alt="Faz'at Akhook — Family Cooking Assistant" width="160" height="96" /></a>
+      <h3><a href="https://github.com/mohmmed-Alkadi/Fszaat_akhow-0">Faz'at Akhook</a></h3>
+      <p>An Arabic family cooking assistant with recipes, cooking timers, shopping lists, a family cookbook, local notes, backups, sharing, and offline PWA support.</p>
+      <p><sub>React · TypeScript · Vite · Tailwind CSS · Dexie · Zustand</sub></p>
+      <a href="https://github.com/mohmmed-Alkadi/Fszaat_akhow-0">View Repository →</a>
     </td>
   </tr>
 </table>
 
-<br />
+<p align="center"><a href="https://github.com/mohmmed-Alkadi?tab=repositories">View All Repositories →</a></p>
 
-## Tech stack
+## Most Used Languages
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,git,github,docker,figma&perline=6" alt="Technology stack" />
-</div>
-
-<br />
-
-## Selected projects
+Based on GitHub's language byte totals across the public repositories in this profile:
 
 <table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/mohmmed-Alkadi?tab=repositories">Explore Projects</a></h3>
-      <p>A growing collection of practical experiments, ideas, and software projects.</p>
-      <p><sub>Open source · Continuous learning</sub></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/mohmmed-Alkadi?tab=stars">Curated Discoveries</a></h3>
-      <p>Technologies, tools, and ideas that inspire better digital experiences.</p>
-      <p><sub>Web · Design · Technology</sub></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/mohmmed-Alkadi">GitHub Journey</a></h3>
-      <p>Follow along as ideas become experiments, experiments become products, and products become impact.</p>
-      <p><sub>Build · Learn · Share</sub></p>
-    </td>
-  </tr>
+  <tr><td><strong>TypeScript</strong></td><td width="70%"><code>███████████████████████████████████████████</code></td><td>85.99%</td></tr>
+  <tr><td><strong>JavaScript</strong></td><td><code>███▌</code></td><td>7.07%</td></tr>
+  <tr><td><strong>CSS</strong></td><td><code>███</code></td><td>6.36%</td></tr>
+  <tr><td><strong>HTML</strong></td><td><code>▍</code></td><td>0.58%</td></tr>
 </table>
 
-<br />
-
-## GitHub activity
-
-<div align="center">
-  <a href="https://github.com/mohmmed-Alkadi?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-3-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1120" alt="Repositories" />
-  </a>
-  <a href="https://github.com/mohmmed-Alkadi?tab=followers">
-    <img src="https://img.shields.io/github/followers/mohmmed-Alkadi?label=Followers&style=for-the-badge&color=22D3EE&labelColor=0B1120" alt="Followers" />
-  </a>
-  <a href="https://github.com/mohmmed-Alkadi">
-    <img src="https://img.shields.io/github/last-commit/mohmmed-Alkadi/mohmmed-Alkadi?label=Latest%20activity&style=for-the-badge&color=F59E0B&labelColor=0B1120" alt="Latest activity" />
-  </a>
-</div>
+<p><sub>Source: GitHub repository language statistics for the public repositories in this account. Percentages are calculated from the reported byte totals.</sub></p>
 
 <br />
 
 <div align="center">
-  <a href="https://github.com/mohmmed-Alkadi?tab=overview">
-    <img src="https://img.shields.io/badge/View_GitHub_contribution_graph-0B1120?style=for-the-badge&logo=github&logoColor=white&labelColor=8B5CF6" alt="View GitHub contribution graph" />
-  </a>
+  <sub><strong>Dream it. Code it. Build it.</strong></sub>
 </div>
-
-<br />
-
-## Currently learning
-
-```text
-Product thinking  ━━━━━━━━━━━━━━━━━━━━━━━  80%
-System design     ━━━━━━━━━━━━━━━━━━      65%
-Open source       ━━━━━━━━━━━━━━━         55%
-Technical writing ━━━━━━━━━━━━━━━━━       60%
-```
-
-<br />
-
-## Let's create something meaningful
-
-Have an idea, a challenge, or an interesting collaboration in mind? I would love to hear from you.
-
-<div align="center">
-  <a href="https://github.com/mohmmed-Alkadi?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_my_repositories-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <sub>Designed with intention · Built with curiosity · Shared with the community</sub>
-</div>
-
-<!-- Optional: add a contribution snake after enabling the GitHub Action from
-     https://github.com/Platane/snk in your profile repository. -->

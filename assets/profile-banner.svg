@@ -1,63 +1,45 @@
-<svg width="1600" height="420" viewBox="0 0 1600 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Mohmmed Sharaf Al-qadi developer profile banner</title>
-  <desc id="desc">A dark futuristic developer profile banner with neon violet and cyan accents.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+  <title id="title">Mohmmed Sharaf Al-qadi — Software Developer</title>
+  <desc id="desc">A dark developer portfolio banner with a night skyline, mountains, code symbols, and a programmer at a desk.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="420" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#080B18"/>
-      <stop offset="0.55" stop-color="#111827"/>
-      <stop offset="1" stop-color="#0B1120"/>
-    </linearGradient>
-    <linearGradient id="glow" x1="260" y1="0" x2="1390" y2="420" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8B5CF6"/>
-      <stop offset="0.52" stop-color="#22D3EE"/>
-      <stop offset="1" stop-color="#F59E0B"/>
-    </linearGradient>
-    <radialGradient id="orbA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 80) rotate(35) scale(420 260)">
-      <stop stop-color="#7C3AED" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="orbB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1360 340) rotate(-30) scale(390 260)">
-      <stop stop-color="#06B6D4" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="blur" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="18"/>
-    </filter>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M48 0H0V48" stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1"/>
-    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08090b"/><stop offset="0.62" stop-color="#121417"/><stop offset="1" stop-color="#252018"/></linearGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#6f552b" stop-opacity="0"/><stop offset="0.5" stop-color="#c6a45b" stop-opacity=".55"/><stop offset="1" stop-color="#6f552b" stop-opacity="0"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0d38b"/><stop offset="1" stop-color="#a9843d"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#d7b870" stop-opacity=".20"/><stop offset="1" stop-color="#d7b870" stop-opacity="0"/></radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="10"/></filter>
   </defs>
-
-  <rect width="1600" height="420" rx="28" fill="url(#bg)"/>
-  <rect width="1600" height="420" rx="28" fill="url(#grid)"/>
-  <ellipse cx="260" cy="80" rx="420" ry="260" fill="url(#orbA)"/>
-  <ellipse cx="1360" cy="340" rx="390" ry="260" fill="url(#orbB)"/>
-
-  <g opacity="0.78">
-    <circle cx="1280" cy="92" r="92" stroke="url(#glow)" stroke-opacity="0.33"/>
-    <circle cx="1280" cy="92" r="66" stroke="#22D3EE" stroke-opacity="0.22"/>
-    <circle cx="1280" cy="92" r="5" fill="#22D3EE"/>
-    <path d="M1192 92H1368M1280 4V180" stroke="#22D3EE" stroke-opacity="0.18"/>
+  <rect width="1600" height="520" fill="url(#bg)"/>
+  <circle cx="1310" cy="130" r="170" fill="url(#glow)" filter="url(#soft)"/>
+  <circle cx="1310" cy="130" r="40" fill="#d6bd83" opacity=".75"/>
+  <g fill="#d6bd83" opacity=".5">
+    <circle cx="104" cy="80" r="2"/><circle cx="190" cy="140" r="1.5"/><circle cx="340" cy="68" r="2"/><circle cx="488" cy="132" r="1.5"/><circle cx="635" cy="74" r="2"/><circle cx="755" cy="168" r="1.4"/><circle cx="875" cy="91" r="2"/><circle cx="1005" cy="155" r="1.5"/><circle cx="1150" cy="65" r="1.4"/><circle cx="1460" cy="86" r="1.6"/>
   </g>
-
-  <g opacity="0.85">
-    <path d="M1040 350C1160 260 1220 280 1300 200C1380 120 1460 150 1540 66" stroke="url(#glow)" stroke-width="2" stroke-linecap="round"/>
-    <path d="M1040 350C1160 260 1220 280 1300 200C1380 120 1460 150 1540 66" stroke="url(#glow)" stroke-width="14" stroke-linecap="round" opacity="0.15" filter="url(#blur)"/>
-    <circle cx="1300" cy="200" r="4" fill="#F59E0B"/>
-    <circle cx="1460" cy="150" r="4" fill="#A78BFA"/>
+  <path d="M0 376 L155 245 L270 350 L410 218 L575 372 L715 253 L860 365 L1010 232 L1180 375 L1350 270 L1510 365 L1600 306 V520 H0Z" fill="#0c0d0f"/>
+  <path d="M0 400 L120 325 L245 405 L375 318 L510 410 L640 343 L800 408 L930 323 L1100 414 L1260 340 L1420 410 L1600 350 V520 H0Z" fill="#151719"/>
+  <g fill="#c6a45b" opacity=".34">
+    <rect x="45" y="420" width="7" height="15"/><rect x="72" y="410" width="5" height="25"/><rect x="111" y="425" width="8" height="10"/><rect x="310" y="414" width="7" height="21"/><rect x="336" y="424" width="4" height="11"/><rect x="530" y="416" width="6" height="19"/><rect x="560" y="428" width="8" height="7"/><rect x="730" y="415" width="7" height="20"/><rect x="955" y="420" width="6" height="15"/><rect x="1170" y="410" width="7" height="25"/><rect x="1230" y="425" width="5" height="10"/>
   </g>
-
-  <g transform="translate(128 92)">
-    <rect width="74" height="74" rx="22" fill="#111827" stroke="url(#glow)" stroke-width="2"/>
-    <path d="M23 28L38 43L23 58M45 58H55" stroke="#F8FAFC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect y="435" width="1600" height="2" fill="url(#horizon)"/>
+  <g transform="translate(1190 248)">
+    <rect x="110" y="104" width="230" height="16" rx="8" fill="#070809" stroke="#c6a45b" stroke-opacity=".55"/>
+    <rect x="142" y="52" width="154" height="92" rx="5" fill="#090b0d" stroke="#c6a45b" stroke-width="3"/>
+    <rect x="154" y="64" width="130" height="66" fill="#171b1d"/>
+    <path d="M168 103 l18-18 12 11 22-24 22 18 15-12 17 16" fill="none" stroke="#c6a45b" stroke-width="3" opacity=".8"/>
+    <circle cx="226" cy="93" r="4" fill="#e8cf8e"/>
+    <path d="M45 156 Q75 104 112 100 Q142 116 150 176 L42 176Z" fill="#0a0b0d" stroke="#6f552b" stroke-width="2"/>
+    <circle cx="99" cy="81" r="31" fill="#111315" stroke="#c6a45b" stroke-width="2"/>
+    <path d="M70 83 Q96 44 129 78" fill="none" stroke="#c6a45b" stroke-width="5" opacity=".65"/>
+    <path d="M52 176 L18 208 M132 176 L164 208" stroke="#0a0b0d" stroke-width="17" stroke-linecap="round"/>
+    <path d="M50 154 L142 138" stroke="#c6a45b" stroke-width="3" opacity=".5"/>
   </g>
-
-  <text x="128" y="235" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="800" letter-spacing="-2">Mohmmed Sharaf Al-qadi</text>
-  <text x="132" y="283" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="500" letter-spacing="4">BUILDING DIGITAL EXPERIENCES WITH INTENTION</text>
-  <rect x="132" y="316" width="210" height="4" rx="2" fill="url(#glow)"/>
-  <circle cx="364" cy="318" r="4" fill="#22D3EE"/>
-  <circle cx="382" cy="318" r="4" fill="#8B5CF6"/>
-  <circle cx="400" cy="318" r="4" fill="#F59E0B"/>
-
-  <text x="128" y="378" fill="#64748B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="2">DEVELOPER · DESIGNER · LIFELONG LEARNER</text>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" fill="#f4f0e8">
+    <text x="105" y="194" font-size="48" font-weight="700" letter-spacing="1">Mohmmed Sharaf Al-qadi</text>
+    <text x="110" y="248" font-size="26" fill="#c6a45b" letter-spacing="5">SOFTWARE DEVELOPER</text>
+    <text x="110" y="304" font-size="22" fill="#c9c6be">Learning, Building, and Growing.</text>
+    <text x="110" y="365" font-size="16" fill="#8e8a80" letter-spacing="4">CODE  ·  INNOVATE  ·  BUILD BETTER</text>
+  </g>
+  <g fill="none" stroke="#c6a45b" stroke-opacity=".35" stroke-width="1">
+    <path d="M110 338 H560"/><path d="M110 355 H430"/><path d="M1065 80 h70 M1100 45 v70"/><path d="M70 40 h28 M84 26 v28"/>
+  </g>
+  <rect x="20" y="20" width="1560" height="480" rx="14" fill="none" stroke="#c6a45b" stroke-opacity=".35"/>
 </svg>
